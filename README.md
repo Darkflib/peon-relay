@@ -242,3 +242,7 @@ registry:
 ## Config
 
 Environment overrides use `PEON_` prefix with `__` nesting: `PEON_AUDIO__MUTE=true`, `PEON_SERVER__PORT=9999`.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
